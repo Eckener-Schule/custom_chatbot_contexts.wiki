@@ -92,15 +92,9 @@ Config: Stage/Live, API key, default profile — **TBD**
 
 ## 6. To‑Be‑Done (chapter list)
 
-* **Admin Console** (Health, Logs, Branding) — **TBD**
-* **Behavior Profiles** & **Advice Rules** (next‑response hints) — **TBD**
-* **Stage/Live switch** + health checks — **TBD**
-* **Privacy (GDPR):** Export/Erase, Consent, Retention — **TBD**
-* **Theming & i18n** (CSS variables, locale) — **TBD**
-* **Metrics/KPIs** (TTFT, deflection, uptime) — **TBD**
-* **Dual Licensing** (SBL vs. Enterprise) — **TBD**
-* **Security Checklist** (API keys, CORS, TLS) — **TBD**
-* **Release Notes** (Sprint 1/2) — **TBD**
+* **Usage** (How to use) — **TBD**
+* **Maintenance** (Code Maintenance) — **TBD**
+* **Future Plans** (Future of the Project & Roadmap) — **TBD**
 
 ---
 
