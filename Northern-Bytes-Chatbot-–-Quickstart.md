@@ -1,4 +1,4 @@
-Version: v0.1 • Date: 2025‑09‑30
+Version: v0.2 • Date: 2025‑10‑02
 
 This **minimal guide** gets the project running locally in a few steps. All further chapters are marked as **TBD** (to be done).
 
