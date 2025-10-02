@@ -86,7 +86,7 @@ exit
 [nb_chatbot title="Questions?" profile="support"]
 ```
 
-Config: Stage/Live, API key, default profile — **TBD**
+Config: Stage/Live, API key, default profile
 
 ---
 
