@@ -1,2 +1,2 @@
-# Participants:
+# Contributors:
 > Jordan Seiffert 
