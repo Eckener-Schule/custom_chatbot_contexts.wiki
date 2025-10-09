@@ -1,6 +1,6 @@
 # Contributors:
 * Jordan Seiffert 
-* Tom Nessel
+* SargentPidizzel
 * Fattis-hash
 * KCT977
 * Simon Hoyer
