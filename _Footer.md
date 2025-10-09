@@ -1,6 +1,7 @@
 # Contributors:
 > Jordan Seiffert 
 > Tom Nessel
-> Fattis-hash
+> Mattis Frank
 > KCT977
-Simon Hoyer
+> Simon Hoyer
+> Jose Escauriza
